@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parallax Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+    .parallax {
+      height: 100vh;
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 3em;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px black;
+    }
+    #section1 {
+      background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+    }
+
+    #section2 {
+      background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+    }
+
+    #section3 {
+      background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    }
+
+    /* Content section */
+    .content {
+      padding: 60px;
+      
+      background: #f4f4f4;
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      padding: 15px;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.2em;
+    }
+
+    .navbar a:hover {
+      color: #ffcc00;
+    }
+    .h2 {
+        text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <a href="#section1">Home</a>
+    <a href="#section2">About</a>
+    <a href="#section3">Contact</a>
+  </div>
+  <div id="section1" class="parallax">
+    Cristiano Ronaldo dos Santos averio
+  </div>
+  <div class="content">
+    <h2 >About CR7</h2>
+    <p>
+      Cristiano Ronaldo dos Santos Aveiro was born on February 5, 1985, in Funchal, the capital of Madeira,<b> Portugal</b>. The youngest of four children, Ronaldo was named after his father's favorite actor, Ronald Reagan, who was president of the United States at the time of his birth. His mother, Dolores, worked as a cook and a cleaner, and his father, Dinis, was a gardener. Ronaldo has an older brother and two older sisters.
+    </p>
+  </div>
+  <div id="section2" class="parallax">
+    About Cristiano Ronaldo
+  </div>
+  <div class="content">
+    <h2>His Football Achivements</h2>
+    <p>
+      <ul>
+        <li>Ballon d'Or: Has won five Ballon d'Or awards.</li> 
+        <li>Champions League: Holds the record for the most goals and appearances in the competition.</li> 
+        <li>International Goals: Has scored more international goals than any other male player.</li>
+        <li>First Player to Score in 5 World Cups: A unique record in the sport.</li>
+      </ul>
+    </p>
+  </div>
+  <div id="section3" class="parallax">
+    Contact Us
+  </div>
+  <div class="content">
+    <h2>Get in Touch</h2>
+    <p>
+      Feel free to reach out via email at <b>info@example.com</b> or connect with us on social media.  
+      Scroll back up to experience the parallax again!
+    </p>
+  </div>
+</body>
+</html>
